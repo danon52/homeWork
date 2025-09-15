@@ -1,0 +1,202 @@
+body{
+  background-color: #F4F9E2;
+}
+
+.Image_velo{
+  margin-left: 167px;
+}
+
+.Text_info{
+  font-size: 14px;
+}
+
+.Button{
+  width: 150px;
+  height: 50px;
+  background-color: #F9B640;
+  color: white;
+  border: 0px;
+  border-radius: 50px;
+  margin-top: 52px; ;
+  font-size: 14px;  
+
+}
+
+.Info{
+  display: flex;
+  margin-top: 62px; ;
+}
+
+.Image_velo_and_info{
+   display: flex;
+   justify-content: space-between;
+}
+.loc_img{
+  margin-left:167px;
+}
+
+.Text_info_1{
+   margin-left:69px;
+     text-decoration: none;
+color: black;
+
+}
+.Text_info_2{
+     margin-left:69px;
+       text-decoration: none;
+color: black;
+
+
+}
+
+.Text_info{
+text-decoration: none;
+color: black;
+
+}
+
+.local_image{  
+display: flex;
+justify-content: center;
+
+
+
+}
+
+.more_tetx{
+  font-size: 24px;
+  margin-top:46px ;
+
+}
+
+.text_dino_info{
+  margin-top: 170px ;
+  margin-right: 51px;
+
+}
+
+
+.local_image_Offers{
+display: flex;
+justify-content: right;
+/* margin-top: 100px; */
+
+
+
+}
+
+.text_dino_info_Offers{
+ margin-top: 170px ;
+  margin-right: 51px;
+
+}
+
+.more_tetx_Offers{
+  font-size: 24px;
+  margin-top:46px ;
+
+}
+
+
+.Brathers_clone{
+font-size: 24px;
+
+}
+
+
+.Brathers{
+font-size: 24px;
+
+}
+
+.parent_brather{
+  margin-top: 500px;
+  text-align: center;
+}
+.bac{
+  /* background-color: ; */
+}
+
+.bacgraund{
+  background-color: #62D0DF;
+}
+
+.Color_ser{
+  width: 480px;
+  height: 450px;
+  top: 2082px;
+}
+
+.Parents_color{
+display: flex;
+justify-content: center;
+
+
+}
+.Color_ser{
+    width: 480px;
+  height: 450px;
+  top: 2082px;
+  background-color: #22356F;
+  font-size: 32px;
+    text-align:center;
+      color: white;
+/* margin-top: ; */
+
+}
+.Color_ser_one{
+   width: 480px;
+  height: 450px;
+  top: 2082px;
+  background-color: #0052C1;
+
+}
+.Color_ser_two{
+   width: 480px;
+  height: 450px;
+  top: 2082px;
+  background-color: #76B58B;
+font-size: 32px;
+  text-align:center;
+    color: white;
+
+}
+
+.Size_font{
+  font-size: 32px;
+    text-align:center;
+  color: white;
+  margin-top: 126px;
+}
+.Tetx_1{
+  margin-top: 126px;
+}
+.Tetx_2{
+    margin-top: 126px;
+
+}
+.BagColor{
+  margin-top: 137px;
+}
+
+.bike{
+  display: flex;
+justify-content: center;
+}
+
+
+
+.Rent_bike{
+  margin-top: 242px;
+  margin-left: 150px;
+}
+
+.bike{
+  display: flex;
+  justify-content: left;
+}
+
+.Image_bike{
+  display: flex;
+  justify-content: left;
+}
